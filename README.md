@@ -4,13 +4,15 @@
 
 I make programs smaller and/or faster.
 
-Kolmogorov complexity and Shannon entropy are my two obsessions. What is the shortest program that still does the job? How few bits does the data really need? I like to work close to the metal: the fewest steps, the most bitwise operators.
+Kolmogorov complexity and Shannon entropy are my two obsessions. What is the shortest program that still does the job? How few bits does the data really need? That is one axis: size. The other is speed and memory: the fewest CPU cycles, the fewest bytes of RAM, bitwise operations instead of branches, no wasted allocations. The two often pull against each other, and finding the balance is the fun part.
+
+CPUs, RAM and disks I can reason about. GPUs are another dimension, and there my friends Claude & Gemini show me the way 😄
 
 I studied Molecular Biology and Genetics at Gebze Technical University, so lately I point all of this at genomes.
 
 ## ♟️ [FideLite](https://github.com/cuneytinan/FideLite): how small can chess get if it stays chess?
 
-Kolmogorov complexity pushed to its end in a simulation. Not one rule skipped, faithful to FIDE, in every language I can reach.
+Kolmogorov complexity, chased as far as it goes in a simulation. Not one rule skipped, faithful to FIDE, in every language I can reach.
 
 | | Size | |
 |---|---|---|

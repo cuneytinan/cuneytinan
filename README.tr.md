@@ -4,7 +4,9 @@
 
 Programları küçültür ve/veya hızlandırırım.
 
-İki takıntım var: Kolmogorov karmaşıklığı ve Shannon entropisi. Aynı işi yapan en kısa program hangisi? Bu veri aslında kaç bit? Makineye olabildiğince yakın çalışmayı severim: en az adım, en çok bit işlemi.
+İki takıntım var: Kolmogorov karmaşıklığı ve Shannon entropisi. Aynı işi yapan en kısa program hangisi? Bu veri aslında kaç bit? Bu bir eksen: boyut. Öbürü hız ve bellek: en az işlemci döngüsü, en az RAM, dallanma yerine bit işlemleri, boşa bellek ayırmamak. İkisi çoğu zaman birbirini çekiştirir; dengeyi bulmak işin en keyifli yanı.
+
+İşlemciyi, RAM'i ve diski kafamda çözebiliyorum. GPU ise başka bir boyut; orada dostlarım Claude ve Gemini bana yol gösteriyor 😄
 
 Gebze Teknik Üniversitesi'nde Moleküler Biyoloji ve Genetik okudum. Son zamanlarda bütün bunları genomlara uyguluyorum.
 
