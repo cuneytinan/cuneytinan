@@ -1,5 +1,7 @@
 # Hi, I'm Cüneyt 👋
 
+[Türkçesi için tıklayın](https://github.com/cuneytinan/cuneytinan/blob/main/README.tr.md)
+
 I make programs smaller and/or faster.
 
 Kolmogorov complexity and Shannon entropy are my two obsessions. What is the shortest program that still does the job? How few bits does the data really need? I like to work close to the metal: the fewest steps, the most bitwise operators.
@@ -23,7 +25,7 @@ There are dozens of variants. **[fidelite.art](https://www.fidelite.art)** is th
 
 Platforms and arbiter apps skip some rules and take shortcuts on others. Mateless goes back over all of them, down to the rarest edge cases, and decides win, loss or draw in the fairest way.
 
-My claim: the most modern and most accurate arbiter algorithm there is, in 23 languages. The data is in the repo, so test it.
+My claim: the most modern and most accurate arbiter algorithm there is, in 23 languages. Some of the ports are still in progress and will be finished within a few months; the details are in the repo. So is the data, so test it.
 
 It thinks in bitboards, the fastest method in chess programming, right up against the limit of the processor. I can't claim it is the absolute limit, but it is certainly very close. If you know how to make it faster, write to me.
 
