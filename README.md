@@ -21,7 +21,7 @@ Kolmogorov complexity pushed to its end in a simulation. Not one rule skipped, f
 
 There are dozens of variants. **[fidelite.art](https://www.fidelite.art)** is the roof over all of them, and more than that: it takes the rules apart [article by article](https://www.fidelite.art/#rules) to show what each one means for a chess program, and lists [what every platform should have](https://www.fidelite.art/#wishlist). More than playing chess, understanding its world is a passion of mine.
 
-## ⚡ [Mateless](https://github.com/cuneytinan/Mateless): the fairest result, down to the last edge case
+## ⚖️ [Mateless](https://github.com/cuneytinan/Mateless): the fairest result, down to the last edge case
 
 Platforms and arbiter apps skip some rules and take shortcuts on others. Mateless goes back over all of them, down to the rarest edge cases, and decides win, loss or draw in the fairest way.
 
@@ -44,6 +44,6 @@ At 12 I was building Counter-Strike 1.6 maps. Compiling one took hours, and when
 
 ## Now
 
-I'm looking for work in bioinformatics or performance engineering, ideally where biology meets LLMs. I use LLMs heavily in my own work, and I say so in my pull requests.
+I'm a recent graduate (2025) looking for a junior role in bioinformatics or performance engineering, ideally where biology meets LLMs.
 
 [LinkedIn](https://www.linkedin.com/in/cuneytinan)

@@ -21,7 +21,7 @@ Kolmogorov karmaşıklığına bir simülasyonda sonuna kadar meydan okuma. Tek 
 
 Onlarca varyantı var. **[fidelite.art](https://www.fidelite.art/tr)** hepsinin çatısı, ama bundan fazlası: kuralları [madde madde](https://www.fidelite.art/tr#rules) didik didik edip her birinin bir satranç programı için ne anlama geldiğini gösteriyor, [her platformda olması gerekenleri](https://www.fidelite.art/tr#wishlist) sıralıyor. Satranç oynamaktan çok, dünyasını anlamak benim için bir tutku.
 
-## ⚡ [Mateless](https://github.com/cuneytinan/Mateless): en uç duruma kadar en adil sonuç
+## ⚖️ [Mateless](https://github.com/cuneytinan/Mateless): en uç duruma kadar en adil sonuç
 
 Platformlar ve hakem uygulamaları bazı kuralları atlıyor, bazılarında kestirmeden gidiyor. Mateless hepsini yeniden inceliyor, en nadir uç durumlara kadar iniyor ve kazanmayı, kaybetmeyi, beraberliği en adil şekilde belirliyor.
 
@@ -44,6 +44,6 @@ Bağımlılık yok, kayan nokta yok. Altı seviyesi var ve her biri hız, oran v
 
 ## Şimdi
 
-Biyoinformatik ya da performans mühendisliği alanında iş arıyorum; en çok da biyolojiyle dil modellerinin buluştuğu yerde. Kendi işlerimde dil modellerini yoğun kullanıyorum ve bunu PR'larımda açıkça yazıyorum.
+2025 mezunuyum. Biyoinformatik ya da performans mühendisliği alanında junior bir pozisyon arıyorum; en çok da biyolojiyle dil modellerinin buluştuğu yerde.
 
 [LinkedIn](https://www.linkedin.com/in/cuneytinan)
